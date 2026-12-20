@@ -3,10 +3,10 @@
 This project is a demostartion of how Google's PgageRank algorithm works on a samll web network.In this project, many fascinating mathematical ideas from linear algebra,probability, and markov chain are used to model how a search engine can determine the relative importance of web pages.
 ## How it works
 The program:
-1.Reads a directed web grapg from 'graph.txt'.
+1.Reads a directed web graph from 'graph.txt'.
 2.Represents the links using python dictionary.
 3.Constracts a transition probability matrix.
-4.Applies adamping factor of 0.85.
+4.Applies a damping factor of 0.85.
 5.Uses iterative matrix multiplication  to calculate pageRank.
 6.Repeats the calculation until the values converge.
 7.Sorts the pages according to their pageRank.
